@@ -14,6 +14,13 @@ body { margin: 0; background: #E8F3FB; }
 .pol { background: #fff; padding: 8px 8px 8px 8px; border-radius: 6px; box-shadow: 0 8px 20px rgba(31,53,82,0.2); flex: 0 0 auto; max-width: 100%; box-sizing: border-box; }
 .pol img { display: block; width: 100%; height: auto; border-radius: 3px; }
 h1, h2, h3, p { margin: 0; }
+.flags { height: 64px; padding-top: 14px; box-sizing: border-box; overflow: hidden; display: flex; justify-content: center; background: linear-gradient(#1F3552, #1F3552) 0 13px / 100% 2px no-repeat; }
+.flags i { flex: 0 0 70px; height: 50px; clip-path: polygon(9px 0, 61px 0, 35px 100%); }
+.flags i:nth-child(5n+1) { background: #F2674F; }
+.flags i:nth-child(5n+2) { background: #FFC23D; }
+.flags i:nth-child(5n+3) { background: #4C9F63; }
+.flags i:nth-child(5n+4) { background: #4FA3DC; }
+.flags i:nth-child(5n+5) { background: #FF8FB1; }
 h1, h2, h3 { font-family: 'Fredoka', 'Trebuchet MS', sans-serif; text-wrap: balance; }
 </style>
 
@@ -22,20 +29,7 @@ h1, h2, h3 { font-family: 'Fredoka', 'Trebuchet MS', sans-serif; text-wrap: bala
 
 <div style="width: 100%; background: #E8F3FB; color: #1F3552; font-family: 'Nunito', 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.6; overflow: hidden; -webkit-print-color-adjust: exact; print-color-adjust: exact;">
 
-<svg viewBox="0 0 800 72" width="100%" style="display: block;" aria-hidden="true">
-<line x1="0" y1="14" x2="800" y2="14" stroke="#1F3552" stroke-width="2"/>
-<polygon points="14,16 66,16 40,66" fill="#F2674F"/>
-<polygon points="84,16 136,16 110,66" fill="#FFC23D"/>
-<polygon points="154,16 206,16 180,66" fill="#4C9F63"/>
-<polygon points="224,16 276,16 250,66" fill="#4FA3DC"/>
-<polygon points="294,16 346,16 320,66" fill="#FF8FB1"/>
-<polygon points="364,16 416,16 390,66" fill="#F2674F"/>
-<polygon points="434,16 486,16 460,66" fill="#FFC23D"/>
-<polygon points="504,16 556,16 530,66" fill="#4C9F63"/>
-<polygon points="574,16 626,16 600,66" fill="#4FA3DC"/>
-<polygon points="644,16 696,16 670,66" fill="#FF8FB1"/>
-<polygon points="714,16 766,16 740,66" fill="#F2674F"/>
-</svg>
+<div class="flags" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 
 <div style="max-width: 794px; margin: 0 auto; padding: 24px 24px 64px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px;">
 
@@ -52,7 +46,7 @@ h1, h2, h3 { font-family: 'Fredoka', 'Trebuchet MS', sans-serif; text-wrap: bala
 <p style="align-self: flex-start; background: #1F3552; color: #fff; font-weight: 800; font-size: 17px; padding: 10px 18px; border-radius: 999px;">Søndag den 24. januar 2027 &middot; kl. 11.30</p>
 </div>
 <div style="flex: 0 1 270px; position: relative; padding-top: 28px;">
-<svg viewBox="0 0 120 110" width="120" style="position: absolute; top: -14px; right: -18px; z-index: 2;" aria-hidden="true">
+<svg viewBox="0 -10 120 120" width="120" style="position: absolute; top: -24px; right: -18px; z-index: 2; overflow: visible;" aria-hidden="true">
 <path d="M30 56 C34 80 40 92 46 108" stroke="#1F3552" stroke-width="1.5" fill="none"/>
 <path d="M62 50 C60 76 56 92 50 108" stroke="#1F3552" stroke-width="1.5" fill="none"/>
 <path d="M92 56 C88 80 80 92 74 108" stroke="#1F3552" stroke-width="1.5" fill="none"/>
@@ -206,7 +200,29 @@ h1, h2, h3 { font-family: 'Fredoka', 'Trebuchet MS', sans-serif; text-wrap: bala
 <p style="font-weight: 800; font-size: 16px; padding-top: 8px;">Søndag kl. 11.30 &middot; Øster Hurup Legeland, Kystvejen 57, 9560 Øster Hurup</p>
 </div>
 
+<svg viewBox="0 -14 360 124" width="300" style="align-self: center; margin-top: -24px;" aria-hidden="true">
+<rect x="20" y="44" width="80" height="66" rx="3" fill="#F2674F"></rect>
+<rect x="14" y="34" width="92" height="16" rx="3" fill="#D9533C"></rect>
+<rect x="52" y="34" width="16" height="76" fill="#FFC23D"></rect>
+<ellipse cx="48" cy="26" rx="13" ry="8" transform="rotate(-20 48 26)" fill="#FFC23D"></ellipse>
+<ellipse cx="72" cy="26" rx="13" ry="8" transform="rotate(20 72 26)" fill="#FFC23D"></ellipse>
+<circle cx="60" cy="30" r="5" fill="#E0A116"></circle>
+<rect x="140" y="26" width="90" height="84" rx="3" fill="#4FA3DC"></rect>
+<rect x="134" y="16" width="102" height="16" rx="3" fill="#3B8BC2"></rect>
+<rect x="177" y="16" width="16" height="94" fill="#FF8FB1"></rect>
+<ellipse cx="171" cy="8" rx="14" ry="9" transform="rotate(-20 171 8)" fill="#FF8FB1"></ellipse>
+<ellipse cx="199" cy="8" rx="14" ry="9" transform="rotate(20 199 8)" fill="#FF8FB1"></ellipse>
+<circle cx="185" cy="13" r="5" fill="#E0678F"></circle>
+<rect x="265" y="62" width="75" height="48" rx="3" fill="#4C9F63"></rect>
+<rect x="260" y="54" width="85" height="14" rx="3" fill="#3A8450"></rect>
+<rect x="295" y="54" width="16" height="56" fill="#FFC23D"></rect>
+<ellipse cx="291" cy="47" rx="12" ry="7" transform="rotate(-20 291 47)" fill="#FFC23D"></ellipse>
+<ellipse cx="315" cy="47" rx="12" ry="7" transform="rotate(20 315 47)" fill="#FFC23D"></ellipse>
+<circle cx="303" cy="51" r="4.5" fill="#E0A116"></circle>
+</svg>
+
 </div>
+
 </div>
 
 </body>
